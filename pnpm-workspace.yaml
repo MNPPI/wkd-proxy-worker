@@ -28,7 +28,7 @@ overrides:
   # REMOVE when the parent dependency resolves >= 10.7.4 (Renovate bump)
   ip-address@<10.7.4: 10.7.4
   # minimatch ≥11.0.1 floor for GHSA-g3hv-75wg-m249 — REMOVE when lockfile resolves ≥11.0.1 without this pin and that alert is gone.
-  minimatch@<11.0.1: 11.0.1
+  minimatch@<11.0.1: 11.0.8
   nanoid@>=3.0.0 <3.3.18: 3.3.18
   postcss@<=8.5.22: 8.5.23
   # proxy-addr ≥2.0.8 floor for GHSA-jqcg-44mw-7w3h — REMOVE when lockfile resolves ≥2.0.8 without this pin and that alert is gone.
