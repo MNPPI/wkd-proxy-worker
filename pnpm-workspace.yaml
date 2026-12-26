@@ -24,7 +24,7 @@ overrides:
   # handlebars ≥4.7.10 floor for GHSA-8r5x-fm3f-whwj / GHSA-p8wg-vrv2-v86f / GHSA-xw65-4hp5-5hc7 — REMOVE when lockfile resolves ≥4.7.10 without this pin and those alerts are gone.
   handlebars@<4.7.10: 4.7.10
   # hono ≥4.13.16 floor for GHSA-crvj-82cr-hjcx / GHSA-gqvv-2mrq-wpjv / GHSA-hxh3-vqpv-xpqv / GHSA-4h7h-rv7c-7m2v / GHSA-h7mg-cq63-vhpq / GHSA-3gg2-335m-rxc6 / GHSA-4m76-xfj5-7975 / GHSA-46wx-v44x-9hh2 — REMOVE when lockfile resolves ≥4.13.16 without this pin and those alerts are gone.
-  hono@<4.13.16: 4.13.16
+  hono@<4.13.16: 4.13.26
   # REMOVE when the parent dependency resolves >= 10.7.4 (Renovate bump)
   ip-address@<10.7.4: 10.7.4
   # minimatch ≥11.0.8 floor for GHSA-g3hv-75wg-m249 / GHSA-cf2h-pxjq-68xw / GHSA-c859-jr93-m5j4 — exact 11.0.8 (do not take 11.0.9 or 11.0.10; 11.0.10 is not soaked). GHSA-3924-r96c-gp9w stays until 11.0.10. REMOVE when lockfile resolves ≥11.0.8 without this pin and those alerts are gone.
