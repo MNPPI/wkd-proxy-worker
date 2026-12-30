@@ -29,7 +29,7 @@ overrides:
   sharp@<0.35.5: 0.35.5
   smol-toml: 1.9.0
   source-map-js@<1.2.2: 1.2.2
-  tar@<8.0.2: 8.0.2
+  tar@<8.0.2: 8.1.9
   tinypool@<2.1.2: 2.1.2
   undici@>=6.0.0 <6.27.0: ^6.27.0
   undici@>=7.0.0 <7.30.1: 7.30.1
@@ -2117,8 +2117,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  tar@8.0.2:
-    resolution: {integrity: sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==}
+  tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
 
   tinybench@2.9.0:
@@ -3741,7 +3741,7 @@ snapshots:
   github-actionlint@1.7.12:
     dependencies:
       adm-zip: 0.6.1
-      tar: 8.0.2
+      tar: 8.1.9
 
   glob-parent@5.1.2:
     dependencies:
@@ -4153,7 +4153,7 @@ snapshots:
       minimatch: 11.0.10
       picocolors: 1.1.1
       picospinner: 3.0.0
-      tar: 8.0.2
+      tar: 8.1.9
       tinyclip: 0.1.15
       tinypool: 2.1.2
       valibot: 1.4.2(typescript@5.9.3)
@@ -4344,7 +4344,7 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  tar@8.0.2: {}
+  tar@8.1.9: {}
 
   tinybench@2.9.0: {}
 
